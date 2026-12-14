@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/clasp-banner-v1.0.webp" alt="CLASP — Control Layer for Agent Systems and Policy, v1.0" width="100%">
+</p>
+
 # CLASP — Control Layer for Agent Systems and Policy
 
 CLASP is a control layer for agent systems: scaffolding that makes an
